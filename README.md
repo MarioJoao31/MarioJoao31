@@ -1,7 +1,7 @@
 Hi 👋 My name is Mário Pinto
 ============================
 
-Student in IPCA Masters in Applied Artificial Intelligence (1Y OF MY Master's Degree)
+Student in IPCA Masters in Applied Artificial Intelligence (2Y OF MY Master's Degree)
 --------------------
 
 Coding for 6 years now... Love jumping into random project, nevermind the difficulty. 
